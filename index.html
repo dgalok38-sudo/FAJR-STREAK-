@@ -793,7 +793,8 @@ onAuthStateChanged(auth, async user => {
 function syncRoles() {
   const uid = state.authUser?.uid;
   state.isMainAdmin = Boolean(uid && state.mainAdminUid === uid);
-  state.isAdmin = Boolean(uid && (state.isMainAdmin || state.adminsMap[uid] === true));
+  state.isAdmin = Boolean(uid && (state.isMainAdmin || state.adminsMap[uid] === true))state.isAdmin = Boolean(uid && (state.isMainAdmin || state.adminsMap[uid] === true || state.usersMap[uid]?.role === 'admin'));
+;
 }
 
 onValue(usersRef, snap => { state.usersMap = snap.val() || {}; render(); });
