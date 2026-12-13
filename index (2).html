@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071b14"><title>FAJR STREAK — Rise with Consistency</title>
+<style>
+:root{--bg:#071b14;--panel:#0e2a20;--panel2:#14382a;--line:#24513c;--text:#effaf2;--muted:#a3bbae;--green:#42c982;--green2:#a4f0c2;--gold:#e8c477;--red:#f17e7e;--yellow:#f1cc78;--shadow:0 18px 48px #0005;--radius:22px}
+[data-theme="light"]{--bg:#f1f7f2;--panel:#fff;--panel2:#e7f2e9;--line:#d1e3d5;--text:#14271c;--muted:#63786a;--green:#16834b;--green2:#d5f5e1;--gold:#98702b;--red:#bd4545;--yellow:#8b681b;--shadow:0 14px 34px #173a2412}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 85% -5%,#1b6844 0,transparent 34%),var(--bg);color:var(--text);font:15px/1.55 Inter,system-ui,-apple-system,Segoe UI,sans-serif;transition:background .25s,color .25s}button,input,select,textarea{font:inherit}button{border:0;border-radius:13px;padding:11px 15px;background:linear-gradient(135deg,var(--green2),var(--green));color:#062315;font-weight:800;cursor:pointer;transition:transform .18s,filter .18s}button:hover{filter:brightness(1.06);transform:translateY(-1px)}button:active{transform:scale(.98)}button:disabled{opacity:.45;cursor:not-allowed;transform:none}.secondary{background:var(--panel2);color:var(--text);border:1px solid var(--line)}.danger{background:#592b2b;color:#ffe5e5}.goldbtn{background:linear-gradient(135deg,#f5dfaa,#c99b45);color:#2b210c}.wrap{width:min(1120px,100%);margin:auto;padding:22px}.top{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:22px}.brand{display:flex;align-items:center;gap:12px}.logo{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(145deg,#f1d38c,#c3923c);color:#17301f;font-size:25px;box-shadow:0 8px 24px #d6ad5633}.brand strong{display:block;letter-spacing:2px;font-size:17px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:1.7px}.actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.actions button{padding:9px 12px}.hero{position:relative;overflow:hidden;padding:30px;border:1px solid #ffffff16;border-radius:28px;background:linear-gradient(115deg,#174a32,#0c2b20 65%,#1b5035);box-shadow:var(--shadow);margin-bottom:18px;animation:rise .65s both}.hero:after{content:'☾';position:absolute;right:7%;top:-55px;font-size:210px;color:#ffffff0b;pointer-events:none}.eyebrow{font-size:11px;font-weight:850;letter-spacing:2.3px;color:#d6e9bd}.hero h1{font-size:clamp(29px,5vw,48px);line-height:1.1;margin:9px 0 10px;max-width:700px}.hero p{color:#c7dfcf;max-width:650px;margin:0}.hero .date-chip{display:inline-flex;gap:7px;align-items:center;margin-top:20px;padding:7px 11px;border-radius:99px;background:#ffffff12;border:1px solid #ffffff20;color:#e8f5eb;font-size:12px}.nav{display:flex;gap:8px;overflow:auto;padding:3px 1px 12px;margin-bottom:5px;scrollbar-width:none}.nav::-webkit-scrollbar{display:none}.tab{white-space:nowrap;background:var(--panel);color:var(--muted);border:1px solid var(--line)}.tab.active{background:var(--green);color:#062315;border-color:var(--green)}.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px}.card{min-width:0;background:linear-gradient(145deg,var(--panel),color-mix(in srgb,var(--panel) 88%,var(--panel2)));border:1px solid var(--line);border-radius:var(--radius);padding:19px;box-shadow:var(--shadow);animation:rise .45s both}.span-8{grid-column:span 8}.span-4{grid-column:span 4}.span-6{grid-column:span 6}.span-12{grid-column:span 12}.card h2,.card h3{margin:0 0 12px}.muted{color:var(--muted)}.small{font-size:12px}.label{font-size:11px;font-weight:850;letter-spacing:1px;color:var(--muted)}.stat{font-size:clamp(30px,5vw,43px);font-weight:900;letter-spacing:-1.8px;line-height:1.2}.gold{color:var(--gold)}.row{display:flex;justify-content:space-between;align-items:center;gap:12px}.streakline{display:flex;align-items:center;gap:8px}.flame{font-size:26px;animation:pulse 1.8s infinite}.progress{height:9px;border-radius:99px;background:var(--panel2);overflow:hidden;margin-top:14px}.progress i{height:100%;display:block;width:0;background:linear-gradient(90deg,var(--green),var(--gold));border-radius:99px;transition:width .7s}.freeze-icons{font-size:22px;letter-spacing:5px;margin:10px 0}.freeze-icon{display:inline-block;animation:float 2.6s ease-in-out infinite}.freeze-icon:nth-child(2){animation-delay:.2s}.freeze-icon:nth-child(3){animation-delay:.4s}.pill{display:inline-flex;align-items:center;padding:4px 9px;border-radius:99px;font-size:11px;font-weight:850;background:var(--panel2);color:var(--muted)}.pill.good{color:var(--green);background:#1c5637}.pill.wait{color:var(--yellow);background:#5a4821}.pill.bad{color:var(--red);background:#512c2c}.pill.gold{color:var(--gold);background:#4a3918}.calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:13px}.day{min-height:52px;display:grid;place-items:center;align-content:center;gap:1px;border-radius:12px;background:var(--panel2);border:1px solid var(--line);font-size:11px;color:var(--muted)}.day b{font-size:14px;color:var(--text)}.day.present{background:#174c31;border-color:#2d9b5c;color:#baf1ce}.day.pending{background:#51431f;border-color:#9c7b31;color:#ffe5a1}.day.frozen{background:#183d5a;border-color:#3777a1;color:#bfe7ff}.day.absent,.day.rejected{background:#512d2d;border-color:#9a4949;color:#ffc1c1}.day.head{min-height:27px;background:transparent;border:0;font-weight:800}.field{display:grid;gap:6px;margin:12px 0}.field label{font-size:12px;font-weight:750;color:var(--muted)}.field input,.field select,.field textarea{width:100%;min-width:0;padding:12px 13px;border-radius:12px;background:var(--bg);border:1px solid var(--line);color:var(--text);outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--green);box-shadow:0 0 0 3px #42c98220}.full{width:100%}.inline{display:flex;gap:8px;flex-wrap:wrap}.inline>*{flex:1}.list{display:grid;gap:0}.item{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.item:last-child{border-bottom:0}.notice{padding:12px 14px;background:var(--panel2);border:1px solid var(--line);border-radius:13px;color:var(--muted);font-size:12px}.tablewrap{overflow:auto}.table{width:100%;border-collapse:collapse;min-width:440px}.table th,.table td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);font-size:13px}.table th{color:var(--muted);font-size:11px;letter-spacing:.6px}.rank{font-size:20px}.profile-avatar{width:58px;height:58px;display:grid;place-items:center;border-radius:19px;background:linear-gradient(145deg,var(--gold),#8b672b);color:#fff;font-size:25px;font-weight:900}.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.mini-stat{background:var(--panel2);border:1px solid var(--line);border-radius:15px;padding:13px}.mini-stat b{display:block;font-size:22px}.chart{height:180px;display:flex;align-items:end;gap:10px;padding:15px 4px 0;border-bottom:1px solid var(--line)}.barcol{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:end;height:100%;gap:7px;min-width:0}.bar{width:min(34px,75%);min-height:4px;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,var(--gold),var(--green));transition:height .6s}.barcol small{font-size:10px;color:var(--muted)}.barcol em{font-size:10px;font-style:normal;color:var(--text)}.hidden{display:none!important}.modal{position:fixed;inset:0;z-index:20;background:#000a;display:grid;place-items:center;padding:16px;backdrop-filter:blur(8px)}.modalbox{width:min(430px,100%);background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:22px;box-shadow:var(--shadow);animation:pop .25s both}.modalbox h2{margin:0}.auth-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0 6px}.auth-tab{background:var(--panel2);color:var(--muted);border:1px solid var(--line)}.auth-tab.active{background:var(--green);color:#062315;border-color:var(--green)}.footer{text-align:center;color:var(--muted);font-size:11px;padding:28px 0 80px}.toast{position:fixed;z-index:30;left:50%;bottom:22px;transform:translateX(-50%);max-width:90%;padding:12px 17px;border-radius:13px;background:#dff8e7;color:#10351e;font-weight:800;box-shadow:var(--shadow);animation:pop .2s}.empty{text-align:center;padding:24px 8px;color:var(--muted)}.empty b{display:block;font-size:27px;margin-bottom:6px}.mobile-bottom{display:none}
+.window-box{background:var(--panel2);border:1px solid var(--line);border-radius:16px;padding:14px;margin:10px 0}.countdown{font-size:26px;font-weight:900;letter-spacing:1px;color:var(--gold);margin:4px 0}.badge-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}.badge-item{display:flex;align-items:center;gap:9px;padding:10px;border-radius:13px;background:var(--panel2);border:1px solid var(--line);opacity:.48}.badge-item.unlocked{opacity:1;border-color:var(--green);background:color-mix(in srgb,var(--panel2) 75%,#1c5637 25%)}.badge-ico{font-size:20px}.dua-card{background:var(--panel2);border:1px solid var(--line);border-radius:15px;padding:14px;margin-top:10px}.dua-ar{font-size:18px;font-weight:700;color:var(--gold);text-align:right;direction:rtl;margin-bottom:6px}.pulse-bar{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:13px;background:var(--panel2);border:1px solid var(--line)}.recovery-drawer{margin-top:12px;padding:13px;border-radius:15px;background:var(--panel2);border:1px dashed var(--gold)}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}@keyframes pop{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:scale(1)}}@keyframes pulse{50%{transform:scale(1.14)}}@keyframes float{50%{transform:translateY(-4px)}}
+@media(max-width:760px){.wrap{padding:13px}.top{align-items:flex-start}.brand strong{font-size:14px}.brand small{font-size:9px}.logo{width:42px;height:42px}.actions{justify-content:flex-end}.actions button{padding:8px 9px;font-size:12px}.hero{padding:22px;border-radius:22px}.hero:after{right:-10px;font-size:145px;top:-25px}.hero h1{font-size:31px;max-width:90%}.hero p{font-size:13px;max-width:90%}.span-8,.span-4,.span-6{grid-column:span 12}.card{padding:16px;border-radius:18px}.nav{margin-left:-2px}.day{min-height:43px;border-radius:9px}.stats-grid{gap:7px}.mini-stat{padding:10px}.mini-stat b{font-size:19px}.mobile-bottom{position:fixed;z-index:10;bottom:0;left:0;right:0;display:flex;justify-content:space-around;gap:5px;padding:9px 7px calc(9px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--panel) 92%,transparent);border-top:1px solid var(--line);backdrop-filter:blur(14px)}.mobile-bottom button{flex:1;padding:8px 4px;font-size:10px;background:transparent;color:var(--muted);border-radius:10px}.mobile-bottom button.active{background:var(--panel2);color:var(--green)}.footer{padding-bottom:95px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="brand"><div class="logo">☾</div><div><strong>FAJR STREAK</strong><small>RISE WITH CONSISTENCY</small></div></div>
+  <div class="actions">
+    <button class="secondary" id="langBtn">বাংলা</button>
+    <button class="secondary" id="themeBtn" aria-label="Toggle theme">☀️</button>
+    <button class="secondary" id="authBtn">Sign in</button>
+    <button class="secondary hidden" id="logoutBtn" data-en="Sign out" data-bn="লগআউট">Sign out</button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="eyebrow" data-en="A BETTER MORNING STARTS HERE" data-bn="একটি সুন্দর সকাল শুরু হোক এখান থেকেই">A BETTER MORNING STARTS HERE</div>
+  <h1 data-en="Build consistency, one Fajr at a time." data-bn="প্রতিটি ফজরের মাধ্যমে গড়ে তুলুন ধারাবাহিকতা।">Build consistency, one Fajr at a time.</h1>
+  <p data-en="Log your daily Fajr before 8:00 AM, recover forgotten logs within 48 hours, and grow together as a community." data-bn="প্রতিদিন সকাল ৮:০০ টার আগে ফজর লগ করুন, ভুলে গেলে ৪৮ ঘণ্টার মধ্যে রিকভার করুন এবং কমিউনিটির সঙ্গে এগিয়ে চলুন।">Log your daily Fajr before 8:00 AM, recover forgotten logs within 48 hours, and grow together as a community.</p>
+  <div class="date-chip">✦ <span id="todayLabel"></span></div>
+</section>
+
+<nav class="nav" aria-label="Main navigation">
+  <button class="tab active" data-view="dashboard">⌂ <span data-en="Dashboard" data-bn="ড্যাশবোর্ড">Dashboard</span></button>
+  <button class="tab" data-view="leaderboard">♛ <span data-en="Leaderboard" data-bn="লিডারবোর্ড">Leaderboard</span></button>
+  <button class="tab" data-view="profile">◉ <span data-en="My profile" data-bn="আমার প্রোফাইল">My profile</span></button>
+  <button class="tab hidden" data-view="admin">⚙ <span data-en="Admin" data-bn="অ্যাডমিন">Admin</span></button>
+</nav>
+
+<main id="dashboardView"><div class="grid">
+<section class="card span-8">
+  <div class="row">
+    <div>
+      <div class="label" data-en="YOUR CURRENT STREAK" data-bn="আপনার বর্তমান স্ট্রিক">YOUR CURRENT STREAK</div>
+      <div class="streakline"><div class="stat" id="streak">0</div><span class="flame">🔥</span></div>
+      <div class="muted small" id="memberName">@guest</div>
+    </div>
+    <div style="text-align:right">
+      <div class="label" data-en="PERSONAL BEST" data-bn="সর্বোচ্চ স্ট্রিক">PERSONAL BEST</div>
+      <div class="stat gold" id="best">0</div>
+      <div class="small muted" data-en="days" data-bn="দিন">days</div>
+    </div>
+  </div>
+  <div class="progress"><i id="progress"></i></div>
+  <p class="small muted" id="progressText">3 consecutive Fajr days recharge your freeze shields.</p>
+</section>
+
+<section class="card span-4">
+  <div class="label" data-en="FREEZE BALANCE" data-bn="ফ্রিজ ব্যালেন্স">FREEZE BALANCE</div>
+  <div class="freeze-icons" id="freezeIcons">❄️ ❄️ ❄️</div>
+  <div class="stat" id="freezeCount">3 / 3</div>
+  <p class="small muted" data-en="Use a freeze shield to protect your streak or recover a forgotten log within 48 hours." data-bn="আপনার স্ট্রিক রক্ষা করতে বা ৪৮ ঘণ্টার মধ্যে ভুলে যাওয়া লগ রিকভার করতে Freeze ব্যবহার করুন।">Use a freeze shield to protect your streak or recover a forgotten log within 48 hours.</p>
+</section>
+
+<section class="card span-8">
+  <div class="row"><h3 data-en="Monthly attendance" data-bn="মাসিক উপস্থিতি">Monthly attendance</h3><span class="pill" id="monthLabel"></span></div>
+  <div class="calendar" id="calendar"></div>
+  <div class="inline small muted" style="margin-top:12px">
+    <span>🟢 <span data-en="Present" data-bn="উপস্থিত">Present</span></span>
+    <span>❄️ <span data-en="Frozen / Grace" data-bn="ফ্রিজ / রিকভার">Frozen / Grace</span></span>
+    <span>🔴 <span data-en="Missed" data-bn="মিস হয়েছে">Missed</span></span>
+  </div>
+</section>
+
+<section class="card span-4">
+  <div class="row"><h3 data-en="Fajr & Log window" data-bn="ফজর ও লগ সময়সীমা">Fajr & Log window</h3><span class="pill good" id="windowBadge">OPEN UNTIL 8:00 AM</span></div>
+  <div class="window-box">
+    <div class="label" id="countdownLabel">LOG CLOSES AT 8:00 AM IN</div>
+    <div class="countdown" id="fajrCountdown">00:00:00</div>
+    <p class="small muted" style="margin:4px 0 0" id="windowDesc">Daily check-in stays open until 8:00 AM. One tap logs today's Fajr streak immediately.</p>
+    <div class="inline small" style="margin-top:10px">
+      <div class="mini-stat" style="padding:9px"><span class="label">FAJR STARTS</span><b style="font-size:15px">05:12 AM</b></div>
+      <div class="mini-stat" style="padding:9px"><span class="label">LOG END TIME</span><b style="font-size:15px">08:00 AM</b></div>
+    </div>
+  </div>
+  <button class="full" id="quickLogBtn" data-en="✦ Log Today's Fajr" data-bn="✦ আজকের ফজর লগ করুন">✦ Log Today's Fajr</button>
+  <p class="small muted" id="quickLogMsg" style="margin-top:8px" aria-live="polite"></p>
+
+  <button class="secondary full" style="margin-top:6px" id="toggleRecoveryBtn" data-en="🕊️ Forgot to log? Recover streak" data-bn="🕊️ লগ করতে ভুলে গেছেন? রিকভার করুন">🕊️ Forgot to log? Recover streak</button>
+
+  <div class="recovery-drawer hidden" id="recoveryDrawer">
+    <div class="label" style="color:var(--gold)" data-en="48-HOUR GRACE RECOVERY" data-bn="৪৮ ঘণ্টার গ্রেস রিকভারি">48-HOUR GRACE RECOVERY</div>
+    <p class="small muted" style="margin:6px 0 10px" data-en="Prayed Fajr on time yesterday or earlier today (after 8:00 AM) but forgot to press Log? Recover it within 48 hours." data-bn="গতকাল বা আজ সকাল ৮:০০ টার আগে ফজর পড়েছেন কিন্তু লগ দিতে ভুলে গেছেন? ৪৮ ঘণ্টার মধ্যে রিকভার করুন।">Prayed Fajr on time yesterday or earlier today (after 8:00 AM) but forgot to press Log? Recover it within 48 hours.</p>
+    <div class="field" style="margin:8px 0">
+      <label data-en="Select missed date (last 2 days)" data-bn="ভুলে যাওয়া তারিখ নির্বাচন করুন (গত ২ দিন)">Select missed date (last 2 days)</label>
+      <select id="recoveryDateSelect"></select>
+    </div>
+    <button class="goldbtn full" id="useFreezeRecoverBtn" data-en="❄️ Recover Instantly (Uses 1 Freeze)" data-bn="❄️ সাথে সাথে রিকভার করুন (১টি Freeze লাগবে)">❄️ Recover Instantly (Uses 1 Freeze)</button>
+    <div class="field" style="margin:10px 0 6px">
+      <label data-en="No freeze left? Send note to Main Admin" data-bn="Freeze না থাকলে মেইন অ্যাডমিনকে নোট পাঠান">No freeze left? Send note to Main Admin</label>
+      <input id="recoveryReason" maxlength="100" placeholder="e.g. Prayed in jama'ah, forgot phone">
+    </div>
+    <button class="secondary full" id="sendRecoveryNoteBtn" data-en="📩 Send Grace Note to Main Admin" data-bn="📩 মেইন অ্যাডমিনকে নোট পাঠান">📩 Send Grace Note to Main Admin</button>
+  </div>
+</section>
+
+<section class="card span-6">
+  <div class="row"><h3 data-en="Fajr Revival & Badges" data-bn="ফজর রিভাইভাল ও ব্যাজ">Fajr Revival & Badges</h3><span class="pill good" id="revivalBadge">0 / 3 DAYS</span></div>
+  <p class="small muted" data-en="Complete 3 consecutive Fajr days to recharge freeze shields and unlock consistency badges." data-bn="টানা ৩ দিন ফজর সম্পন্ন করলে Freeze রিচার্জ হবে এবং নতুন ব্যাজ আনলক হবে।">Complete 3 consecutive Fajr days to recharge freeze shields and unlock consistency badges.</p>
+  <div class="progress" style="margin-top:8px"><i id="revivalBar"></i></div>
+  <div class="badge-row" id="badgesGrid"></div>
+</section>
+
+<section class="card span-6">
+  <div class="row"><h3 data-en="Community Fajr Pulse" data-bn="কমিউনিটি ফজর পালস">Community Fajr Pulse</h3><span class="pill gold" id="pulseCount">0 logged today</span></div>
+  <div class="pulse-bar" style="margin-top:8px">
+    <span style="font-size:22px">🌅</span>
+    <div>
+      <b style="font-size:13px" id="pulseHeadline">Dawn is rising across the community</b>
+      <div class="small muted" id="pulseSub">Be among today's early risers before 8:00 AM.</div>
+    </div>
+  </div>
+  <div class="dua-card">
+    <div class="label" style="margin-bottom:6px" data-en="MORNING DHIKR & DU'A" data-bn="সকালের যিকির ও দোয়া">MORNING DHIKR & DU'A</div>
+    <div class="dua-ar" id="duaAr">اللَّهُمَّ بَارِكْ لِأُمَّتِي فِي بُكُورِهَا</div>
+    <div class="small" id="duaEn">"O Allah, bless my Ummah in their early morning hours." — Sunan Abi Dawud</div>
+  </div>
+</section>
+
+<section class="card span-6">
+  <div class="row"><h3 data-en="Weekly progress" data-bn="সাপ্তাহিক অগ্রগতি">Weekly progress</h3><span class="pill" data-en="Last 7 days" data-bn="গত ৭ দিন">Last 7 days</span></div>
+  <div class="chart" id="weeklyChart"></div>
+</section>
+
+<section class="card span-6">
+  <div class="row"><h3 data-en="Your activity" data-bn="আপনার কার্যক্রম">Your activity</h3><span class="pill" id="totalDays">0 records</span></div>
+  <div class="list" id="activity"></div>
+</section>
+</div></main>
+
+<main id="leaderboardView" class="hidden"><section class="card">
+  <div class="row">
+    <div><h2 data-en="Community leaderboard" data-bn="কমিউনিটি লিডারবোর্ড">Community leaderboard</h2><p class="muted small" data-en="Celebrate steady progress together." data-bn="একসঙ্গে ধারাবাহিক অগ্রগতি উদযাপন করুন।">Celebrate steady progress together.</p></div>
+    <span class="pill gold" data-en="TOP MEMBERS" data-bn="সেরা সদস্য">TOP MEMBERS</span>
+  </div>
+  <div id="podium" class="stats-grid" style="margin:18px 0"></div>
+  <div class="tablewrap"><table class="table"><thead><tr><th>#</th><th data-en="Member" data-bn="সদস্য">Member</th><th data-en="Streak" data-bn="স্ট্রিক">Streak</th><th data-en="Total Fajr" data-bn="মোট ফজর">Total Fajr</th></tr></thead><tbody id="leaderRows"></tbody></table></div>
+</section></main>
+
+<main id="profileView" class="hidden"><div class="grid">
+  <section class="card span-6">
+    <div class="row">
+      <div class="row" style="justify-content:flex-start"><div class="profile-avatar" id="avatar">G</div><div><h2 id="profileName">Guest</h2><div class="muted small" id="joined">Sign in to save profile</div></div></div>
+      <span class="pill good" id="roleBadge" data-en="MEMBER" data-bn="সদস্য">MEMBER</span>
+    </div>
+    <div class="field"><label data-en="Display username" data-bn="ইউজারনেম">Display username</label><input id="profileInput" maxlength="24" placeholder="Your username"></div>
+    <button id="saveProfile" class="full" data-en="Save profile" data-bn="প্রোফাইল সংরক্ষণ">Save profile</button>
+    <button id="claimMainAdminBtn" class="goldbtn full hidden" style="margin-top:8px" data-en="👑 Set Me as Main Admin" data-bn="👑 আমাকে মেইন অ্যাডমিন করুন">👑 Set Me as Main Admin</button>
+  </section>
+  <section class="card span-6">
+    <h3 data-en="Your milestones" data-bn="আপনার অর্জন">Your milestones</h3>
+    <div class="stats-grid">
+      <div class="mini-stat"><b id="profileBest">0</b><span class="small muted" data-en="Best streak" data-bn="সর্বোচ্চ স্ট্রিক">Best streak</span></div>
+      <div class="mini-stat"><b id="profileTotal">0</b><span class="small muted" data-en="Total Fajr" data-bn="মোট ফজর">Total Fajr</span></div>
+      <div class="mini-stat"><b id="profileFreezes">3</b><span class="small muted" data-en="Freezes left" data-bn="অবশিষ্ট ফ্রিজ">Freezes left</span></div>
+    </div>
+    <div class="notice" style="margin-top:14px" id="milestoneText">Your next milestone is 3 days.</div>
+  </section>
+  <section class="card span-12">
+    <h3 data-en="Progress overview" data-bn="অগ্রগতির সারাংশ">Progress overview</h3>
+    <div class="stats-grid">
+      <div class="mini-stat"><b id="profileCurrent">0</b><span class="small muted" data-en="Current streak" data-bn="বর্তমান স্ট্রিক">Current streak</span></div>
+      <div class="mini-stat"><b id="profileMonth">0</b><span class="small muted" data-en="This month" data-bn="এই মাসে">This month</span></div>
+      <div class="mini-stat"><b id="profileRate">0%</b><span class="small muted" data-en="Consistency rate" data-bn="ধারাবাহিকতার হার">Consistency rate</span></div>
+    </div>
+  </section>
+</div></main>
+
+<main id="adminView" class="hidden"><div class="grid">
+  <section class="card span-8">
+    <div class="row">
+      <div><h2 data-en="Main Admin — Community & Grace Notes" data-bn="মেইন অ্যাডমিন — কমিউনিটি ও গ্রেস নোট">Main Admin — Community & Grace Notes</h2><p class="small muted" data-en="Daily logs before 8:00 AM are automatic. Manage members and review 48-hour grace notes here." data-bn="সকাল ৮:০০ টার আগের লগ স্বয়ংক্রিয়। এখান থেকে সদস্য ও ৪৮ ঘণ্টার গ্রেস নোট পরিচালনা করুন।">Daily logs before 8:00 AM are automatic. Manage members and review 48-hour grace notes here.</p></div>
+      <span class="pill gold" id="adminMemberCount">0 members</span>
+    </div>
+    <div id="graceNotesSection" style="margin-top:12px">
+      <div class="label" style="margin-bottom:6px;color:var(--gold)" data-en="FORGOT-TO-LOG GRACE NOTES" data-bn="ভুলে যাওয়া লগের গ্রেস নোট">FORGOT-TO-LOG GRACE NOTES</div>
+      <div class="list" id="graceNotesList"></div>
+    </div>
+    <div style="margin-top:16px">
+      <div class="label" style="margin-bottom:6px" data-en="ALL COMMUNITY MEMBERS" data-bn="সকল কমিউনিটি সদস্য">ALL COMMUNITY MEMBERS</div>
+      <div class="list" id="adminMembersList"></div>
+    </div>
+  </section>
+  <section class="card span-4">
+    <h3 data-en="Admin Controls" data-bn="অ্যাডমিন নিয়ন্ত্রণ">Admin Controls</h3>
+    <div class="notice" id="mainAdminInfo">Main Admin: Not assigned yet</div>
+    <div class="notice" style="margin-top:10px" data-en="Daily Fajr log window closes at 08:00 AM. Users who forgot to log can self-recover within 48h using a Freeze or send you a Grace Note." data-bn="প্রতিদিন ফজর লগের সময় সকাল ০৮:০০ টায় শেষ হয়। ভুলে গেলে ব্যবহারকারীরা ৪৮ ঘণ্টার মধ্যে Freeze দিয়ে রিকভার করতে বা আপনাকে নোট পাঠাতে পারবেন।">Daily Fajr log window closes at 08:00 AM. Users who forgot to log can self-recover within 48h using a Freeze or send you a Grace Note.</div>
+    <button class="secondary full" style="margin-top:12px" id="sendAnnouncementBtn" data-en="📣 Post Morning Reminder" data-bn="📣 সকালের রিমাইন্ডার পোস্ট করুন">📣 Post Morning Reminder</button>
+  </section>
+</div></main>
+
+<div class="footer">FAJR STREAK · COMMUNITY CONSISTENCY TRACKER · FIREBASE CONNECTED<br><span data-en="Instant Fajr logging before 8:00 AM · 48h Grace Recovery · Main Admin Control." data-bn="সকাল ৮:০০ টার আগে তাৎক্ষণিক ফজর লগিং · ৪৮ ঘণ্টার রিকভারি · মেইন অ্যাডমিন কন্ট্রোল।">Instant Fajr logging before 8:00 AM · 48h Grace Recovery · Main Admin Control.</span></div>
+</div>
+
+<nav class="mobile-bottom">
+  <button class="active" data-view="dashboard">⌂<br>Home</button>
+  <button data-view="leaderboard">♛<br>Ranks</button>
+  <button data-view="profile">◉<br>Profile</button>
+  <button class="hidden" data-view="admin">⚙<br>Admin</button>
+</nav>
+
+<div class="modal hidden" id="authModal">
+  <div class="modalbox">
+    <div class="row"><h2 id="authTitle" data-en="Sign in to Fajr Streak" data-bn="ফজর স্ট্রিকে সাইন ইন করুন">Sign in to Fajr Streak</h2><button class="secondary" id="closeModal">✕</button></div>
+    <div class="auth-tabs">
+      <button type="button" class="auth-tab active" id="tabSignIn" data-en="Sign in" data-bn="লগইন">Sign in</button>
+      <button type="button" class="auth-tab" id="tabSignUp" data-en="Create account" data-bn="নতুন অ্যাকাউন্ট">Create account</button>
+    </div>
+    <div class="field hidden" id="signupNameField">
+      <label data-en="Username" data-bn="ইউজারনেম">Username</label>
+      <input id="authUsername" maxlength="24" placeholder="e.g. rahim">
+    </div>
+    <div class="field">
+      <label data-en="Email" data-bn="ইমেইল">Email</label>
+      <input type="email" id="authEmail" placeholder="you@example.com" autocomplete="email">
+    </div>
+    <div class="field">
+      <label data-en="Password" data-bn="পাসওয়ার্ড">Password</label>
+      <input type="password" id="authPassword" placeholder="••••••••" autocomplete="current-password">
+    </div>
+    <button class="full" id="emailAuthSubmit" data-en="Continue with Email" data-bn="ইমেইল দিয়ে এগিয়ে যান">Continue with Email</button>
+    <button class="secondary full" style="margin-top:8px" id="googleAuthBtn" data-en="Continue with Google" data-bn="Google দিয়ে এগিয়ে যান">Continue with Google</button>
+    <p class="small muted" id="authError" style="color:var(--red);margin-top:10px" aria-live="polite"></p>
+  </div>
+</div>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-app.js";
+import { getAnalytics } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-analytics.js";
+import { getDatabase, ref, set, update, onValue, push, remove } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-database.js";
+import {
+  getAuth,
+  onAuthStateChanged,
+  signInWithEmailAndPassword,
+  createUserWithEmailAndPassword,
+  GoogleAuthProvider,
+  signInWithPopup,
+  signOut
+} from "https://www.gstatic.com/firebasejs/11.6.0/firebase-auth.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyCMAVLlV3oUe0KIhpaKlJGIa0bW7Jaa-QQ",
+  authDomain: "fjar-streak-f30d9.firebaseapp.com",
+  databaseURL: "https://fjar-streak-f30d9-default-rtdb.firebaseio.com",
+  projectId: "fjar-streak-f30d9",
+  storageBucket: "fjar-streak-f30d9.firebasestorage.app",
+  messagingSenderId: "70241470254",
+  appId: "1:70241470254:web:663590afad03c314fc5cbf",
+  measurementId: "G-BN7XCHWENL"
+};
+
+const app = initializeApp(firebaseConfig);
+try { getAnalytics(app); } catch (e) {}
+const auth = getAuth(app);
+const rtdb = getDatabase(app);
+const googleProvider = new GoogleAuthProvider();
+
+const usersRef = ref(rtdb, 'fajrStreakData/users');
+const attendanceRef = ref(rtdb, 'fajrStreakData/attendance');
+const adminsRef = ref(rtdb, 'fajrStreakData/admins');
+const mainAdminRef = ref(rtdb, 'fajrStreakData/mainAdminUid');
+const announcementRef = ref(rtdb, 'fajrStreakData/announcement');
+const graceNotesRef = ref(rtdb, 'fajrStreakData/graceNotes');
+
+const END_HOUR = 8; // 8:00 AM daily log cutoff
+const $ = id => document.getElementById(id);
+
+const dateStrOffset = (daysOffset = 0) => {
+  const d = new Date();
+  d.setDate(d.getDate() + daysOffset);
+  return new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+};
+const today = () => dateStrOffset(0);
+
+const sanitizeUsername = (raw, fallback = 'member') => {
+  const clean = String(raw || '').trim().toLowerCase().replace(/[^a-z0-9_.-]/g, '').slice(0, 24);
+  return clean.length >= 2 ? clean : fallback;
+};
+
+let state = {
+  authUser: null,
+  isAdmin: false,
+  isMainAdmin: false,
+  mainAdminUid: null,
+  adminsMap: {},
+  usersMap: {},
+  attendanceMap: {},
+  graceNotesMap: {},
+  announcement: '',
+  authMode: 'signin'
+};
+
+let lang = localStorage.getItem('fsLang') || 'en';
+let theme = localStorage.getItem('fsTheme') || 'dark';
+
+function tr(en, bn) { return lang === 'bn' ? bn : en; }
+function escapeHTML(s) {
+  return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+function toast(msg) {
+  const old = $('toast');
+  if (old) old.remove();
+  const el = document.createElement('div');
+  el.id = 'toast';
+  el.className = 'toast';
+  el.textContent = msg;
+  document.body.append(el);
+  setTimeout(() => el.remove(), 2600);
+}
+function renderText() {
+  document.querySelectorAll('[data-en]').forEach(el => {
+    el.textContent = lang === 'bn' ? el.dataset.bn : el.dataset.en;
+  });
+  $('langBtn').textContent = lang === 'bn' ? 'English' : 'বাংলা';
+  $('themeBtn').textContent = theme === 'dark' ? '☀️' : '🌙';
+}
+function setTheme() {
+  document.documentElement.dataset.theme = theme;
+  localStorage.setItem('fsTheme', theme);
+  renderText();
+}
+
+function isBefore8AM() {
+  const now = new Date();
+  return now.getHours() < END_HOUR;
+}
+
+function getUserRecords(uid) {
+  const byUser = state.attendanceMap[uid];
+  if (!byUser || typeof byUser !== 'object') return [];
+  return Object.entries(byUser).map(([date, rec]) => ({
+    date,
+    status: rec?.status || 'present'
+  }));
+}
+
+function computeStats(uid) {
+  const records = getUserRecords(uid)
+    .filter(a => ['present', 'frozen', 'absent', 'rejected'].includes(a.status))
+    .sort((a, b) => a.date.localeCompare(b.date));
+
+  let streak = 0, run = 0, best = 0, previous = null, balance = 3;
+  for (const a of records) {
+    if (previous) {
+      const gap = Math.round((new Date(a.date + 'T00:00:00') - new Date(previous + 'T00:00:00')) / 86400000);
+      if (gap > 1) { streak = 0; run = 0; }
+    }
+    if (a.status === 'present') {
+      streak++;
+      if (balance === 0) {
+        run++;
+        if (run >= 3) { balance = 3; run = 0; }
+      } else {
+        run = 0;
+      }
+    } else if (a.status === 'frozen') {
+      if (balance > 0) { streak++; balance--; } else { streak = 0; }
+      run = 0;
+    } else {
+      streak = 0; run = 0;
+    }
+    best = Math.max(best, streak);
+    previous = a.date;
+  }
+
+  const total = getUserRecords(uid).filter(a => a.status === 'present').length;
+  return { streak, best, freezes: balance, run, total };
+}
+
+function getAllMembers() {
+  return Object.entries(state.usersMap || {}).map(([uid, u]) => {
+    const stats = computeStats(uid);
+    return {
+      uid,
+      name: sanitizeUsername(u?.name, 'member'),
+      email: u?.email || '',
+      join: u?.join || today(),
+      ...stats
+    };
+  });
+}
+
+function currentMember() {
+  if (!state.authUser) {
+    return {
+      uid: null,
+      name: 'guest',
+      join: today(),
+      streak: 0,
+      best: 0,
+      freezes: 3,
+      run: 0,
+      total: 0
+    };
+  }
+  const uid = state.authUser.uid;
+  const raw = state.usersMap[uid] || {};
+  const fallbackName = sanitizeUsername(
+    raw.name || state.authUser.displayName || (state.authUser.email || '').split('@')[0],
+    'member'
+  );
+  return {
+    uid,
+    name: fallbackName,
+    join: raw.join || today(),
+    ...computeStats(uid)
+  };
+}
+
+function statusFor(uid, date) {
+  if (!uid || !state.attendanceMap[uid]?.[date]) return null;
+  return { date, ...state.attendanceMap[uid][date] };
+}
+
+function showView(view) {
+  if (view === 'admin' && !state.isAdmin) {
+    toast(tr('Admin access denied.', 'অ্যাডমিন অ্যাক্সেস নেই।'));
+    view = 'dashboard';
+  }
+  ['dashboard', 'leaderboard', 'profile', 'admin'].forEach(v => {
+    $(v + 'View').classList.toggle('hidden', v !== view);
+  });
+  document.querySelectorAll('[data-view]').forEach(b => {
+    b.classList.toggle('active', b.dataset.view === view);
+  });
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function openAuthModal(mode = 'signin') {
+  state.authMode = mode;
+  $('authError').textContent = '';
+  $('tabSignIn').classList.toggle('active', mode === 'signin');
+  $('tabSignUp').classList.toggle('active', mode === 'signup');
+  $('signupNameField').classList.toggle('hidden', mode !== 'signup');
+  $('authModal').classList.remove('hidden');
+}
+
+function updateFajrWindow() {
+  const now = new Date();
+  const fajr = new Date(now); fajr.setHours(5, 12, 0, 0);
+  const end8AM = new Date(now); end8AM.setHours(END_HOUR, 0, 0, 0);
+
+  const badge = $('windowBadge');
+  const label = $('countdownLabel');
+  const desc = $('windowDesc');
+  let diffMs = 0;
+
+  if (now < fajr) {
+    badge.textContent = tr('BEFORE FAJR', 'ফজরের আগে');
+    badge.className = 'pill wait';
+    label.textContent = tr('FAJR STARTS IN (OPEN UNTIL 8:00 AM)', 'ফজর শুরু হতে বাকি (সকাল ৮:০০ পর্যন্ত খোলা)');
+    desc.textContent = tr('Prepare for dawn. Daily check-in closes at 8:00 AM.', 'ফজরের প্রস্তুতি নিন। প্রতিদিন সকাল ৮:০০ টায় লগ সময় শেষ হয়।');
+    diffMs = fajr - now;
+  } else if (now < end8AM) {
+    badge.textContent = tr('OPEN UNTIL 8:00 AM', 'সকাল ৮:০০ পর্যন্ত খোলা');
+    badge.className = 'pill good';
+    label.textContent = tr('LOG CLOSES AT 8:00 AM IN', 'সকাল ৮:০০ টায় লগ বন্ধ হতে বাকি');
+    desc.textContent = tr('Log your Fajr prayer now before 8:00 AM!', 'সকাল ৮:০০ টার আগে এখনই আপনার ফজর লগ করুন!');
+    diffMs = end8AM - now;
+  } else {
+    const tomorrow8AM = new Date(end8AM);
+    tomorrow8AM.setDate(tomorrow8AM.getDate() + 1);
+    badge.textContent = tr('CLOSED (AFTER 8:00 AM)', 'সময় শেষ (সকাল ৮:০০ পর)');
+    badge.className = 'pill bad';
+    label.textContent = tr('NEXT WINDOW CLOSES TOMORROW 8:00 AM IN', 'আগামীকাল সকাল ৮:০০ টা পর্যন্ত বাকি');
+    desc.textContent = tr('Today’s 8:00 AM cutoff passed. Prayed on time & forgot to log? Use Grace Recovery below.', 'আজ সকাল ৮:০০ টার সময় পার হয়েছে। সময়মতো নামাজ পড়ে লগ করতে ভুলে গেলে নিচের রিকভারি ব্যবহার করুন।');
+    diffMs = tomorrow8AM - now;
+  }
+
+  const totalSec = Math.max(0, Math.floor(diffMs / 1000));
+  const h = String(Math.floor(totalSec / 3600)).padStart(2, '0');
+  const m = String(Math.floor((totalSec % 3600) / 60)).padStart(2, '0');
+  const s = String(totalSec % 60).padStart(2, '0');
+  $('fajrCountdown').textContent = `${h}:${m}:${s}`;
+}
+
+function renderRecoveryOptions(u) {
+  const sel = $('recoveryDateSelect');
+  if (!sel) return;
+  const candidates = [
+    { date: today(), label: `${today()} (${tr('Today — after 8:00 AM', 'আজ — সকাল ৮:০০ টার পর')})` },
+    { date: dateStrOffset(-1), label: `${dateStrOffset(-1)} (${tr('Yesterday', 'গতকাল')})` },
+    { date: dateStrOffset(-2), label: `${dateStrOffset(-2)} (${tr('2 days ago', '২ দিন আগে')})` }
+  ];
+  sel.innerHTML = candidates.map(c => {
+    const existing = u.uid ? statusFor(u.uid, c.date) : null;
+    const tag = existing ? ` [${existing.status}]` : '';
+    return `<option value="${c.date}" ${existing ? 'disabled' : ''}>${escapeHTML(c.label + tag)}</option>`;
+  }).join('');
+}
+
+function renderBadges(u) {
+  const badges = [
+    { ico: '🌅', title: tr('Dawn Starter', 'ভোরের শুরু'), desc: tr('1+ Fajr logged', '১+ ফজর লগ'), ok: u.total >= 1 },
+    { ico: '🔥', title: tr('3-Day Revival', '৩ দিনের রিভাইভাল'), desc: tr('3+ streak', '৩+ স্ট্রিক'), ok: u.best >= 3 },
+    { ico: '⭐', title: tr('7-Day Steadfast', '৭ দিনের অবিচলতা'), desc: tr('7+ streak', '৭+ স্ট্রিক'), ok: u.best >= 7 },
+    { ico: '👑', title: tr('30-Day Guardian', '৩০ দিনের অভিভাবক'), desc: tr('30+ total Fajr', '৩০+ মোট ফজর'), ok: u.total >= 30 }
+  ];
+  $('badgesGrid').innerHTML = badges.map(b => `
+    <div class="badge-item ${b.ok ? 'unlocked' : ''}">
+      <div class="badge-ico">${b.ico}</div>
+      <div><b style="font-size:12px;display:block">${escapeHTML(b.title)}</b><span class="small muted">${escapeHTML(b.desc)}</span></div>
+    </div>
+  `).join('');
+
+  const sprint = u.streak % 3 === 0 && u.streak > 0 ? 3 : u.streak % 3;
+  $('revivalBadge').textContent = `${sprint} / 3 ${tr('DAYS', 'দিন')}`;
+  $('revivalBar').style.width = `${(sprint / 3) * 100}%`;
+}
+
+function renderPulse() {
+  const t = today();
+  let todayCount = 0;
+  Object.values(state.attendanceMap || {}).forEach(dates => {
+    if (dates?.[t]?.status === 'present' || dates?.[t]?.status === 'frozen') todayCount++;
+  });
+  $('pulseCount').textContent = `${todayCount} ${tr('logged today', 'জন আজ লগ করেছেন')}`;
+  if (state.announcement) {
+    $('pulseHeadline').textContent = state.announcement;
+    $('pulseSub').textContent = tr('Message from Main Admin', 'মেইন অ্যাডমিনের বার্তা');
+  } else {
+    $('pulseHeadline').textContent = tr('Dawn is rising across the community', 'কমিউনিটি জুড়ে ভোরের আলো ছড়িয়ে পড়ছে');
+    $('pulseSub').textContent = tr('Log your Fajr prayer before 8:00 AM to keep your streak alive.', 'আপনার স্ট্রিক ধরে রাখতে সকাল ৮:০০ টার আগে ফজর লগ করুন।');
+  }
+}
+
+function renderCalendar(u) {
+  const now = new Date();
+  const year = now.getFullYear();
+  const month = now.getMonth();
+  const first = new Date(year, month, 1).getDay();
+  const days = new Date(year, month + 1, 0).getDate();
+  const cal = $('calendar');
+  cal.innerHTML = '';
+
+  const heads = lang === 'bn'
+    ? ['রবি', 'সোম', 'মঙ্গল', 'বুধ', 'বৃহঃ', 'শুক্র', 'শনি']
+    : ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+  heads.forEach(x => {
+    const e = document.createElement('div');
+    e.className = 'day head';
+    e.textContent = x;
+    cal.append(e);
+  });
+
+  for (let i = 0; i < first; i++) cal.append(document.createElement('div'));
+
+  for (let n = 1; n <= days; n++) {
+    const date = `${year}-${String(month + 1).padStart(2, '0')}-${String(n).padStart(2, '0')}`;
+    const a = u.uid ? statusFor(u.uid, date) : null;
+    const e = document.createElement('div');
+    e.className = 'day' + (a ? ' ' + a.status : '');
+    e.innerHTML = `<b>${n}</b><span>${a ? (a.status === 'present' ? '✓' : a.status === 'frozen' ? '❄' : '×') : ''}</span>`;
+    e.title = a ? a.status : 'No log';
+    cal.append(e);
+  }
+  $('monthLabel').textContent = now.toLocaleDateString(lang === 'bn' ? 'bn-BD' : 'en-US', { month: 'long', year: 'numeric' });
+}
+
+function renderChart(u) {
+  const host = $('weeklyChart');
+  host.innerHTML = '';
+  const names = lang === 'bn'
+    ? ['রবি', 'সোম', 'মঙ্গল', 'বুধ', 'বৃহঃ', 'শুক্র', 'শনি']
+    : ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+  const now = new Date();
+  const start = new Date(now);
+  start.setDate(now.getDate() - 6);
+
+  for (let i = 0; i < 7; i++) {
+    const d = new Date(start);
+    d.setDate(start.getDate() + i);
+    const key = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    const a = u.uid ? statusFor(u.uid, key) : null;
+    const status = a?.status;
+
+    const col = document.createElement('div');
+    col.className = 'barcol';
+    const em = document.createElement('em');
+    em.textContent = status === 'present' ? '✓' : status === 'frozen' ? '❄' : '';
+    const bar = document.createElement('div');
+    bar.className = 'bar';
+    bar.style.height = (status === 'present' || status === 'frozen' ? 78 : 8) + '%';
+    if (status === 'frozen') bar.style.background = 'linear-gradient(180deg,#80c9f0,#397da8)';
+    const sm = document.createElement('small');
+    sm.textContent = names[d.getDay()];
+    col.append(em, bar, sm);
+    host.append(col);
+  }
+}
+
+function renderActivity(u) {
+  const acts = u.uid
+    ? getUserRecords(u.uid).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 6)
+    : [];
+  $('activity').innerHTML = acts.length
+    ? acts.map(a => `<div class="item"><span>${escapeHTML(a.date)}</span><span class="pill ${a.status === 'present' || a.status === 'frozen' ? 'good' : 'bad'}">${escapeHTML(a.status)}</span></div>`).join('')
+    : `<div class="empty"><b>☀</b>${tr('No Fajr records yet.', 'এখনো কোনো ফজরের রেকর্ড নেই।')}</div>`;
+  $('totalDays').textContent = acts.length + ' ' + tr('records', 'রেকর্ড');
+}
+
+function renderLeaderboard() {
+  const rows = getAllMembers().sort((a, b) => b.streak - a.streak || b.total - a.total);
+  const top = rows.slice(0, 3);
+  $('podium').innerHTML = top.length
+    ? top.map((u, i) => `<div class="mini-stat" style="text-align:center"><div class="rank">${['🥇', '🥈', '🥉'][i]}</div><b style="font-size:16px">@${escapeHTML(u.name)}</b><span class="small muted">🔥 ${u.streak} ${tr('days', 'দিন')}</span></div>`).join('')
+    : '';
+  $('leaderRows').innerHTML = rows.length
+    ? rows.map((u, i) => `<tr><td>${i + 1}</td><td>@${escapeHTML(u.name)} ${u.uid === state.authUser?.uid ? '(you)' : ''} ${u.uid === state.mainAdminUid ? '👑' : ''}</td><td>🔥 ${u.streak}</td><td>${u.total}</td></tr>`).join('')
+    : `<tr><td colspan="4" class="muted">${tr('No members yet.', 'এখনো কোনো সদস্য নেই।')}</td></tr>`;
+}
+
+function renderAdmin() {
+  if (!state.isAdmin) {
+    $('adminMembersList').innerHTML = '';
+    $('graceNotesList').innerHTML = '';
+    return;
+  }
+  const members = getAllMembers().sort((a, b) => b.streak - a.streak);
+  $('adminMemberCount').textContent = `${members.length} ${tr('members', 'সদস্য')}`;
+  const mainUser = state.mainAdminUid ? (state.usersMap[state.mainAdminUid]?.name || state.mainAdminUid.slice(0, 8)) : tr('Not set', 'সেট করা নেই');
+  $('mainAdminInfo').textContent = `👑 Main Admin: @${mainUser}`;
+
+  const notes = Object.entries(state.graceNotesMap || {}).map(([id, n]) => ({ id, ...n })).sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+  $('graceNotesList').innerHTML = notes.length
+    ? notes.map(n => `
+      <div class="item">
+        <div>
+          <b>@${escapeHTML(n.name || 'member')}</b> · <span class="pill wait">${escapeHTML(n.date || '')}</span>
+          <div class="small muted">${escapeHTML(n.reason || 'Forgot to log Fajr')}</div>
+        </div>
+        <div class="inline" style="flex:0 0 auto">
+          <button data-grant-grace="${escapeHTML(n.id)}|${escapeHTML(n.uid)}|${escapeHTML(n.date)}">✓ ${tr('Restore', 'ফিরিয়ে দিন')}</button>
+          <button class="danger" data-dismiss-grace="${escapeHTML(n.id)}">✕</button>
+        </div>
+      </div>
+    `).join('')
+    : `<div class="notice">${tr('No pending forgot-to-log notes.', 'কোনো পেন্ডিং রিকভারি নোট নেই।')}</div>`;
+
+  $('adminMembersList').innerHTML = members.length
+    ? members.map(m => {
+      const isMain = m.uid === state.mainAdminUid;
+      const isSubAdmin = Boolean(state.adminsMap[m.uid]);
+      return `
+        <div class="item">
+          <div>
+            <b>@${escapeHTML(m.name)}</b> ${isMain ? '<span class="pill gold">MAIN ADMIN</span>' : isSubAdmin ? '<span class="pill good">ADMIN</span>' : ''}
+            <div class="muted small">🔥 ${m.streak} ${tr('streak', 'স্ট্রিক')} · ${m.total} ${tr('total', 'মোট')} · ❄️ ${m.freezes}/3</div>
+          </div>
+          <div class="inline" style="flex:0 0 auto">
+            <button class="goldbtn" data-gift-freeze="${escapeHTML(m.uid)}">+1 ❄️</button>
+            ${state.isMainAdmin && !isMain ? `<button class="secondary" data-toggle-admin="${escapeHTML(m.uid)}">${isSubAdmin ? tr('Remove Admin', 'অ্যাডমিন সরান') : tr('Make Admin', 'অ্যাডমিন বানান')}</button>` : ''}
+          </div>
+        </div>
+      `;
+    }).join('')
+    : `<div class="empty"><b>👥</b>${tr('No members yet.', 'এখনো কোনো সদস্য নেই।')}</div>`;
+}
+
+function renderProfile(u) {
+  $('profileName').textContent = '@' + u.name;
+  $('avatar').textContent = u.name.charAt(0).toUpperCase();
+  $('profileInput').value = state.authUser ? u.name : '';
+  $('profileInput').disabled = !state.authUser;
+  $('saveProfile').disabled = !state.authUser;
+  $('joined').textContent = state.authUser ? (tr('Member since ', 'সদস্য হয়েছেন ') + u.join) : tr('Sign in to save profile', 'প্রোফাইল সংরক্ষণে সাইন ইন করুন');
+
+  if (state.isMainAdmin) {
+    $('roleBadge').textContent = tr('MAIN ADMIN 👑', 'মেইন অ্যাডমিন 👑');
+    $('roleBadge').className = 'pill gold';
+  } else if (state.isAdmin) {
+    $('roleBadge').textContent = tr('ADMIN', 'অ্যাডমিন');
+    $('roleBadge').className = 'pill good';
+  } else {
+    $('roleBadge').textContent = tr('MEMBER', 'সদস্য');
+    $('roleBadge').className = 'pill good';
+  }
+
+  const canClaimMain = Boolean(state.authUser && !state.mainAdminUid);
+  $('claimMainAdminBtn').classList.toggle('hidden', !canClaimMain);
+
+  $('profileBest').textContent = u.best;
+  $('profileTotal').textContent = u.total;
+  $('profileFreezes').textContent = u.freezes;
+  $('profileCurrent').textContent = u.streak;
+
+  const now = new Date();
+  const prefix = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-`;
+  const recs = u.uid ? getUserRecords(u.uid) : [];
+  $('profileMonth').textContent = recs.filter(a => a.date.startsWith(prefix) && (a.status === 'present' || a.status === 'frozen')).length;
+  const totalDays = recs.length;
+  $('profileRate').textContent = (totalDays ? Math.round((u.total / totalDays) * 100) : 0) + '%';
+  $('milestoneText').textContent = u.freezes === 0
+    ? tr(`${u.run}/3 consecutive Fajr days toward recharging 3 freezes.`, `${u.run}/৩টি টানা ফজর দিন — পরবর্তী ৩টি Freeze পেতে।`)
+    : tr(`${u.freezes} freeze(s) available. Use them to protect absences or recover a missed log within 48 hours.`, `${u.freezes}টি Freeze আছে। অনুপস্থিতি রক্ষা বা ৪৮ ঘণ্টার মধ্যে ভুলে যাওয়া লগ রিকভার করতে এটি ব্যবহার করুন।`);
+}
+
+function render() {
+  const u = currentMember();
+  $('todayLabel').textContent = new Date().toLocaleDateString(lang === 'bn' ? 'bn-BD' : 'en-US', {
+    weekday: 'long', year: 'numeric', month: 'long', day: 'numeric'
+  });
+  $('streak').textContent = u.streak;
+  $('best').textContent = u.best;
+  $('memberName').textContent = '@' + u.name;
+  $('freezeCount').textContent = u.freezes + ' / 3';
+  $('freezeIcons').innerHTML = Array.from({ length: 3 }, (_, i) => `<span class="freeze-icon" style="opacity:${i < u.freezes ? 1 : .2}">❄️</span>`).join(' ');
+  $('progress').style.width = Math.min(100, u.freezes === 0 ? u.run / 3 * 100 : (u.streak % 3) / 3 * 100) + '%';
+  $('progressText').textContent = u.freezes === 0
+    ? tr(`${u.run}/3 consecutive Fajr days to recharge freezes.`, `Freeze ফিরে পেতে ${u.run}/৩ দিন টানা ফজর লগ দরকার।`)
+    : tr('Log daily before 8:00 AM. Forgot to log? Use 48-hour Grace Recovery.', 'প্রতিদিন সকাল ৮:০০ টার আগে লগ করুন। ভুলে গেলে ৪৮ ঘণ্টার গ্রেস রিকভারি ব্যবহার করুন।');
+
+  const todayRec = u.uid ? statusFor(u.uid, today()) : null;
+  const before8 = isBefore8AM();
+
+  if (todayRec) {
+    $('quickLogBtn').textContent = tr('✓ Logged for Today', '✓ আজকের ফজর লগ সম্পন্ন');
+    $('quickLogBtn').disabled = true;
+    $('quickLogMsg').textContent = tr('Today’s Fajr is logged in your streak.', 'আজকের ফজর আপনার স্ট্রিকে যুক্ত হয়েছে।');
+  } else if (!before8) {
+    $('quickLogBtn').textContent = tr('⏰ Closed for Today (After 8:00 AM)', '⏰ আজকের সময় শেষ (সকাল ৮:০০ পর)');
+    $('quickLogBtn').disabled = true;
+    $('quickLogMsg').textContent = tr('8:00 AM window passed. If you prayed on time, click "Forgot to log?" below.', 'সকাল ৮:০০ টার সময় শেষ। সময়মতো নামাজ পড়লে নিচের "Forgot to log?" বাটন চাপুন।');
+  } else {
+    $('quickLogBtn').textContent = tr("✦ Log Today's Fajr", '✦ আজকের ফজর লগ করুন');
+    $('quickLogBtn').disabled = false;
+    $('quickLogMsg').textContent = tr('Instant check-in before 8:00 AM — no approval wait.', 'সকাল ৮:০০ টার আগে তাৎক্ষণিক চেক-ইন — কোনো অনুমোদনের অপেক্ষা নেই।');
+  }
+
+  renderRecoveryOptions(u);
+  renderCalendar(u);
+  renderBadges(u);
+  renderPulse();
+  renderChart(u);
+  renderActivity(u);
+  renderLeaderboard();
+  renderProfile(u);
+
+  document.querySelectorAll('[data-view="admin"]').forEach(el => {
+    el.classList.toggle('hidden', !state.isAdmin);
+  });
+  renderAdmin();
+
+  if (state.authUser) {
+    $('authBtn').textContent = '@' + u.name;
+    $('logoutBtn').classList.remove('hidden');
+  } else {
+    $('authBtn').textContent = tr('Sign in', 'সাইন ইন');
+    $('logoutBtn').classList.add('hidden');
+  }
+
+  if (!state.isAdmin && !$('adminView').classList.contains('hidden')) {
+    showView('dashboard');
+  }
+}
+
+onAuthStateChanged(auth, async user => {
+  state.authUser = user || null;
+  if (user) {
+    const existing = state.usersMap[user.uid];
+    if (!existing) {
+      const defaultName = sanitizeUsername(
+        user.displayName || (user.email || '').split('@')[0],
+        'member'
+      );
+      await set(ref(rtdb, `fajrStreakData/users/${user.uid}`), {
+        name: defaultName,
+        email: user.email || '',
+        join: today()
+      }).catch(() => {});
+    }
+    if (!state.mainAdminUid) {
+      await set(mainAdminRef, user.uid).catch(() => {});
+      await update(adminsRef, { [user.uid]: true }).catch(() => {});
+    }
+  }
+  syncRoles();
+  render();
+});
+
+function syncRoles() {
+  const uid = state.authUser?.uid;
+  state.isMainAdmin = Boolean(uid && state.mainAdminUid === uid);
+  state.isAdmin = Boolean(uid && (state.isMainAdmin || state.adminsMap[uid] === true || state.usersMap[uid]?.role === 'admin'));
+}
+
+onValue(usersRef, snap => { state.usersMap = snap.val() || {}; render(); });
+onValue(attendanceRef, snap => { state.attendanceMap = snap.val() || {}; render(); });
+onValue(adminsRef, snap => { state.adminsMap = snap.val() || {}; syncRoles(); render(); });
+onValue(mainAdminRef, snap => { state.mainAdminUid = snap.val() || null; syncRoles(); render(); });
+onValue(announcementRef, snap => { state.announcement = snap.val() || ''; renderPulse(); });
+onValue(graceNotesRef, snap => { state.graceNotesMap = snap.val() || {}; renderAdmin(); });
+
+document.querySelectorAll('[data-view]').forEach(b => b.addEventListener('click', () => showView(b.dataset.view)));
+$('langBtn').onclick = () => { lang = lang === 'en' ? 'bn' : 'en'; localStorage.setItem('fsLang', lang); renderText(); render(); };
+$('themeBtn').onclick = () => { theme = theme === 'dark' ? 'light' : 'dark'; setTheme(); };
+
+$('authBtn').onclick = () => state.authUser ? showView('profile') : openAuthModal('signin');
+$('closeModal').onclick = () => $('authModal').classList.add('hidden');
+$('tabSignIn').onclick = () => openAuthModal('signin');
+$('tabSignUp').onclick = () => openAuthModal('signup');
+
+$('emailAuthSubmit').onclick = async () => {
+  $('authError').textContent = '';
+  const email = $('authEmail').value.trim();
+  const password = $('authPassword').value;
+  if (!email || password.length < 6) {
+    $('authError').textContent = tr('Enter a valid email and password (min 6 chars).', 'সঠিক ইমেইল ও কমপক্ষে ৬ অক্ষরের পাসওয়ার্ড দিন।');
+    return;
+  }
+  try {
+    if (state.authMode === 'signup') {
+      const cred = await createUserWithEmailAndPassword(auth, email, password);
+      const chosenName = sanitizeUsername($('authUsername').value, (email.split('@')[0] || 'member'));
+      await set(ref(rtdb, `fajrStreakData/users/${cred.user.uid}`), { name: chosenName, email, join: today() });
+      toast(tr('Account created', 'অ্যাকাউন্ট তৈরি হয়েছে'));
+    } else {
+      await signInWithEmailAndPassword(auth, email, password);
+      toast(tr('Signed in', 'সাইন ইন সফল হয়েছে'));
+    }
+    $('authModal').classList.add('hidden');
+    $('authPassword').value = '';
+  } catch (err) {
+    $('authError').textContent = err.message || tr('Authentication failed.', 'অথেনটিকেশন ব্যর্থ হয়েছে।');
+  }
+};
+
+$('googleAuthBtn').onclick = async () => {
+  $('authError').textContent = '';
+  try {
+    const cred = await signInWithPopup(auth, googleProvider);
+    if (!state.usersMap[cred.user.uid]) {
+      const fallback = sanitizeUsername(cred.user.displayName || (cred.user.email || '').split('@')[0], 'member');
+      await set(ref(rtdb, `fajrStreakData/users/${cred.user.uid}`), { name: fallback, email: cred.user.email || '', join: today() });
+    }
+    $('authModal').classList.add('hidden');
+    toast(tr('Signed in with Google', 'Google দিয়ে সাইন ইন হয়েছে'));
+  } catch (err) {
+    $('authError').textContent = err.message || tr('Google sign-in failed.', 'Google সাইন-ইন ব্যর্থ হয়েছে।');
+  }
+};
+
+$('logoutBtn').onclick = async () => {
+  await signOut(auth);
+  toast(tr('Signed out', 'লগআউট হয়েছে'));
+};
+
+$('quickLogBtn').onclick = async () => {
+  if (!state.authUser) {
+    openAuthModal('signin');
+    toast(tr('Please sign in first.', 'আগে সাইন ইন করুন।'));
+    return;
+  }
+  if (!isBefore8AM()) {
+    toast(tr('Daily 8:00 AM window has closed. Use Grace Recovery below.', 'সকাল ৮:০০ টার সময় শেষ। নিচের গ্রেস রিকভারি ব্যবহার করুন।'));
+    return;
+  }
+  const uid = state.authUser.uid;
+  const date = today();
+  if (statusFor(uid, date)) return;
+  try {
+    await set(ref(rtdb, `fajrStreakData/attendance/${uid}/${date}`), {
+      status: 'present',
+      loggedAt: Date.now()
+    });
+    toast(tr('Fajr logged! Streak updated 🔥', 'ফজর লগ হয়েছে! স্ট্রিক আপডেট হয়েছে 🔥'));
+  } catch (err) {
+    toast(tr('Could not log attendance.', 'লগ করা যায়নি।'));
+  }
+};
+
+$('toggleRecoveryBtn').onclick = () => {
+  $('recoveryDrawer').classList.toggle('hidden');
+};
+
+$('useFreezeRecoverBtn').onclick = async () => {
+  if (!state.authUser) { openAuthModal('signin'); return; }
+  const uid = state.authUser.uid;
+  const u = currentMember();
+  const date = $('recoveryDateSelect').value;
+  if (!date || statusFor(uid, date)) {
+    toast(tr('Select an unlogged date within 48 hours.', '৪৮ ঘণ্টার মধ্যে লগ না করা একটি তারিখ নির্বাচন করুন।'));
+    return;
+  }
+  if (u.freezes < 1) {
+    toast(tr('No Freeze shields left. Send a note to Main Admin below.', 'কোনো Freeze বাকি নেই। নিচ থেকে মেইন অ্যাডমিনকে নোট পাঠান।'));
+    return;
+  }
+  await set(ref(rtdb, `fajrStreakData/attendance/${uid}/${date}`), {
+    status: 'frozen',
+    recoveredAt: Date.now()
+  });
+  $('recoveryDrawer').classList.add('hidden');
+  toast(tr('❄️ Streak recovered using 1 Freeze!', '❄️ ১টি Freeze দিয়ে স্ট্রিক রিকভার হয়েছে!'));
+};
+
+$('sendRecoveryNoteBtn').onclick = async () => {
+  if (!state.authUser) { openAuthModal('signin'); return; }
+  const u = currentMember();
+  const date = $('recoveryDateSelect').value;
+  const reason = $('recoveryReason').value.trim() || 'Prayed Fajr on time, forgot to log';
+  if (!date) return;
+  await push(graceNotesRef, {
+    uid: state.authUser.uid,
+    name: u.name,
+    date,
+    reason,
+    createdAt: Date.now()
+  });
+  $('recoveryReason').value = '';
+  $('recoveryDrawer').classList.add('hidden');
+  toast(tr('📩 Note sent to Main Admin!', '📩 মেইন অ্যাডমিনের কাছে নোট পাঠানো হয়েছে!'));
+};
+
+$('claimMainAdminBtn').onclick = async () => {
+  if (!state.authUser) return;
+  await set(mainAdminRef, state.authUser.uid);
+  await update(adminsRef, { [state.authUser.uid]: true });
+  toast(tr('👑 You are now the Main Admin!', '👑 আপনি এখন মেইন অ্যাডমিন!'));
+};
+
+$('adminView').onclick = async e => {
+  if (!state.isAdmin) return;
+  const gift = e.target.closest('[data-gift-freeze]');
+  const toggleAdmin = e.target.closest('[data-toggle-admin]');
+  const grantGrace = e.target.closest('[data-grant-grace]');
+  const dismissGrace = e.target.closest('[data-dismiss-grace]');
+
+  if (gift) {
+    const uid = gift.dataset.giftFreeze;
+    const targetRecs = getUserRecords(uid).filter(r => r.status === 'frozen');
+    if (targetRecs.length) {
+      const latestFrozen = targetRecs.sort((a, b) => b.date.localeCompare(a.date))[0];
+      await update(ref(rtdb, `fajrStreakData/attendance/${uid}/${latestFrozen.date}`), { status: 'present' });
+      toast(tr('❄️ Restored 1 Freeze shield!', '❄️ ১টি Freeze ফিরিয়ে দেওয়া হয়েছে!'));
+    } else {
+      toast(tr('Member already has full 3/3 freezes.', 'সদস্যের ইতিমধ্যে পূর্ণ ৩/৩ Freeze আছে।'));
+    }
+  } else if (toggleAdmin && state.isMainAdmin) {
+    const uid = toggleAdmin.dataset.toggleAdmin;
+    const nextVal = !state.adminsMap[uid];
+    await update(adminsRef, { [uid]: nextVal || null });
+    toast(nextVal ? tr('Admin role granted', 'অ্যাডমিন দায়িত্ব দেওয়া হয়েছে') : tr('Admin role removed', 'অ্যাডমিন দায়িত্ব সরানো হয়েছে'));
+  } else if (grantGrace) {
+    const [noteId, uid, date] = grantGrace.dataset.grantGrace.split('|');
+    if (uid && date) {
+      await set(ref(rtdb, `fajrStreakData/attendance/${uid}/${date}`), { status: 'present', restoredByAdmin: Date.now() });
+    }
+    if (noteId) await remove(ref(rtdb, `fajrStreakData/graceNotes/${noteId}`));
+    toast(tr('✓ Missed Fajr streak restored!', '✓ ভুলে যাওয়া ফজর স্ট্রিক ফিরিয়ে দেওয়া হয়েছে!'));
+  } else if (dismissGrace) {
+    await remove(ref(rtdb, `fajrStreakData/graceNotes/${dismissGrace.dataset.dismissGrace}`));
+    toast(tr('Note dismissed', 'নোট মুছে ফেলা হয়েছে'));
+  }
+};
+
+$('sendAnnouncementBtn').onclick = async () => {
+  if (!state.isAdmin) return;
+  const msg = prompt(tr('Enter morning reminder message for community:', 'কমিউনিটির জন্য সকালের রিমাইন্ডার লিখুন:'), state.announcement || 'Alhamdulillah! Log your Fajr prayer before 8:00 AM.');
+  if (msg !== null) {
+    await set(announcementRef, msg.trim());
+    toast(tr('📣 Morning reminder updated!', '📣 সকালের রিমাইন্ডার আপডেট হয়েছে!'));
+  }
+};
+
+$('saveProfile').onclick = async () => {
+  if (!state.authUser) { openAuthModal('signin'); return; }
+  const raw = $('profileInput').value.trim().toLowerCase().replace(/\s+/g, '');
+  if (!/^[a-z0-9_.-]{2,24}$/.test(raw)) {
+    toast(tr('Use 2–24 letters, numbers, dot, _ or -.', '২–২৪ অক্ষরের ইউজারনেম দিন।'));
+    return;
+  }
+  await update(ref(rtdb, `fajrStreakData/users/${state.authUser.uid}`), { name: raw });
+  toast(tr('Profile updated', 'প্রোফাইল আপডেট হয়েছে'));
+};
+
+setTheme();
+renderText();
+updateFajrWindow();
+setInterval(updateFajrWindow, 1000);
+render();
+</script>
+</body>
+</html>
