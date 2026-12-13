@@ -794,9 +794,7 @@ function syncRoles() {
   const uid = state.authUser?.uid;
   state.isMainAdmin = Boolean(uid && state.mainAdminUid === uid);
   state.isAdmin = Boolean(uid && (state.isMainAdmin || state.adminsMap[uid] === true))state.isAdmin = Boolean(uid && (state.isMainAdmin || state.adminsMap[uid] === true || state.usersMap[uid]?.role === 'admin'));
-;
-}
-
+;}
 onValue(usersRef, snap => { state.usersMap = snap.val() || {}; render(); });
 onValue(attendanceRef, snap => { state.attendanceMap = snap.val() || {}; render(); });
 onValue(adminsRef, snap => { state.adminsMap = snap.val() || {}; syncRoles(); render(); });
